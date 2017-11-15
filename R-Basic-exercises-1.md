@@ -15,8 +15,8 @@ hist(anscombe$x1)
 #hist直方图📊  
 #hist（x，breaks=3） 如果是这样，breaks表示直方图的组距,3+1个条
 
-plot(anscombe$x1,anscombe$y1). 
-# also you can add ",main=title" to name your pics
+plot(anscombe$x1,anscombe$y1)  
+#also you can add ",main=title" to name your graph
   
 plot(anscombe$x2,anscombe$y2)  
 plot(anscombe$x3,anscombe$y3)  
